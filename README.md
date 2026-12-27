@@ -1,6 +1,6 @@
 # Hi, I'm David Ayobami Okeleye 👋
 
-I'm a postgraduate researcher in Public Health Biotechnology (College of Medicine, University of Ibadan) and a software developer leveraging biotechnology, data science, and AI to build practical solutions for public health challenges in resource-limited settings. My work spans genomics, immunoinformatics, diagnostic antigen design, scientific visualization, software development, and AI-driven health intelligence, with a growing focus on AI safety and biosecurity.
+I'm a postgraduate student and researcher in Public Health Biotechnology (College of Medicine, University of Ibadan) and a software developer leveraging biotechnology, data science, and AI to build practical solutions for public health challenges in resource-limited settings. My work spans genomics, immunoinformatics, diagnostic antigen design, public health, scientific visualization, software development, and AI-driven health intelligence, with a growing focus on AI safety and biosecurity.
 
 I'm drawn to the layer where science meets computation and visual storytelling—building research workflows, software pipelines, and 3D visuals that turn complex biological and epidemiological data into actionable insight, especially in African contexts.
 
