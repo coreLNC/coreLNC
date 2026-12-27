@@ -16,10 +16,13 @@ Outside the lab and terminal, I use Blender for 3D rendering and scientific visu
 
 ### 🤝 Connect & Collaborate
 Always open to connecting with researchers, clinicians, engineers, and builders working at the intersection of health, data, and biosecurity:
-* Email: okeleyetadd@gmail.com
-* LinkedIn: https://linkedin.com
-* Instagram: https://www.instagram.com/corelnc/
-* Linktree: https://linktr.ee
+### 🤝 Connect & Collaborate
+Always open to connecting with researchers, clinicians, engineers, and builders working at the intersection of health, data, and biosecurity:
+* Email: [okeleyetadd@gmail.com](mailto:okeleyetadd@gmail.com)
+* LinkedIn: [David Ayobami Okeleye](https://linkedin.com)
+* ResearchGate: [David Ayobami Okeleye](https://researchgate.net)
+* Instagram: [instagram.com/corelnc](https://www.instagram.com/corelnc/)
+* Linktree: [linktr.ee/coreLNC](https://linktr.ee)
 
 
 <!--
